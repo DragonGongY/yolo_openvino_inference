@@ -1,0 +1,1 @@
+使用openvino进行yolo的所有模型进行推理，适应自己训练的模型，不会推理出错，配合ultralytics进行使用
